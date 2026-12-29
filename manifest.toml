@@ -7,7 +7,7 @@ name = "Journiv"
 description.en = "Self hosted private journaling"
 description.fr = "Journal intime privé auto-hébergé"
 
-version = "0.1.0-32~ynh1"
+version = "0.1.0-33~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -43,8 +43,8 @@ ram.runtime = "500M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/journiv/journiv-app/archive/refs/tags/v0.1.0-beta.32.tar.gz"
-    sha256 = "b6b588ec8763ba4b017c1969f5a738365865fbda51e7cdad3a7d94fd55c756a9"
+    url = "https://github.com/journiv/journiv-app/archive/refs/tags/v0.1.0-beta.33.tar.gz"
+    sha256 = "3db2335f7b30b5cca5d50bc95a721467b7a69405989576f38ae58eb8c0e2dfad"
     
     # beta tags are filtered anyway
     # autoupdate.strategy = "latest_github_tag"
